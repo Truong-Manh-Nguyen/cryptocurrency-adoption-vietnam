@@ -1,0 +1,237 @@
+{
+ "source": "Tables 1 to 5 of the Vietnamese paper, National Economics University Press printing (2022), pp. 456-460. Typed from the printed pages.",
+ "n": 572,
+ "table1_sample": [
+  {
+   "group": "Gender",
+   "rows": [
+    [
+     "Male",
+     36.01
+    ],
+    [
+     "Female",
+     62.59
+    ],
+    [
+     "Prefer not to say",
+     1.4
+    ]
+   ]
+  },
+  {
+   "group": "Education",
+   "rows": [
+    [
+     "Upper secondary or vocational secondary school, or below",
+     5.25
+    ],
+    [
+     "College or university",
+     88.11
+    ],
+    [
+     "Postgraduate",
+     6.64
+    ]
+   ]
+  },
+  {
+   "group": "Region of residence",
+   "rows": [
+    [
+     "North",
+     77.27
+    ],
+    [
+     "Centre",
+     6.99
+    ],
+    [
+     "South",
+     15.74
+    ]
+   ]
+  },
+  {
+   "group": "Marital status",
+   "rows": [
+    [
+     "Married",
+     4.2
+    ],
+    [
+     "Unmarried",
+     95.8
+    ]
+   ]
+  }
+ ],
+ "table2_kmo_attitude": {
+  "kmo": 0.901,
+  "chi_square": 7081.996,
+  "df": 231,
+  "sig": 0.0
+ },
+ "table3_kmo_intention": {
+  "kmo": 0.874,
+  "chi_square": 5913.925,
+  "df": 153,
+  "sig": 0.0
+ },
+ "table4_unstandardised_paths": {
+  "intention": [
+   {
+    "from": "Awareness",
+    "code": "NhTh",
+    "estimate": 0.306,
+    "se": 0.039,
+    "cr": 7.872,
+    "p": "***"
+   },
+   {
+    "from": "Risk",
+    "code": "RR",
+    "estimate": -0.19,
+    "se": 0.032,
+    "cr": -6.013,
+    "p": "***"
+   },
+   {
+    "from": "Social influence",
+    "code": "AHXH",
+    "estimate": 0.049,
+    "se": 0.044,
+    "cr": 1.104,
+    "p": "0.269"
+   },
+   {
+    "from": "Attitude",
+    "code": "TD",
+    "estimate": 0.677,
+    "se": 0.06,
+    "cr": 11.19,
+    "p": "***"
+   }
+  ],
+  "attitude": [
+   {
+    "from": "Usefulness",
+    "code": "THI",
+    "estimate": 0.443,
+    "se": 0.056,
+    "cr": 7.876,
+    "p": "***"
+   },
+   {
+    "from": "Trust",
+    "code": "NT",
+    "estimate": 0.189,
+    "se": 0.039,
+    "cr": 4.818,
+    "p": "***"
+   },
+   {
+    "from": "Risk",
+    "code": "RR",
+    "estimate": 0.032,
+    "se": 0.023,
+    "cr": 1.346,
+    "p": "0.178"
+   },
+   {
+    "from": "Ease of use",
+    "code": "TDSD",
+    "estimate": 0.205,
+    "se": 0.038,
+    "cr": 5.337,
+    "p": "***"
+   }
+  ]
+ },
+ "table5_hypotheses": [
+  {
+   "outcome": "Intention to use cryptocurrency",
+   "h": "H1",
+   "beta": 0.582,
+   "p": 0.0,
+   "result": "Accepted"
+  },
+  {
+   "outcome": "Intention to use cryptocurrency",
+   "h": "H2",
+   "beta": 0.325,
+   "p": 0.0,
+   "result": "Accepted"
+  },
+  {
+   "outcome": "Intention to use cryptocurrency",
+   "h": "H3",
+   "beta": -0.176,
+   "p": 0.0,
+   "result": "Accepted"
+  },
+  {
+   "outcome": "Intention to use cryptocurrency",
+   "h": "H8",
+   "beta": 0.043,
+   "p": 0.269,
+   "result": "Rejected"
+  },
+  {
+   "outcome": "Attitude towards cryptocurrency",
+   "h": "H4",
+   "beta": 0.043,
+   "p": 0.178,
+   "result": "Rejected"
+  },
+  {
+   "outcome": "Attitude towards cryptocurrency",
+   "h": "H5",
+   "beta": 0.238,
+   "p": 0.0,
+   "result": "Accepted"
+  },
+  {
+   "outcome": "Attitude towards cryptocurrency",
+   "h": "H6",
+   "beta": 0.49,
+   "p": 0.0,
+   "result": "Accepted"
+  },
+  {
+   "outcome": "Attitude towards cryptocurrency",
+   "h": "H7",
+   "beta": 0.26,
+   "p": 0.0,
+   "result": "Accepted"
+  }
+ ],
+ "fit_printed_in_figures": {
+  "figures_2_and_4_attitude": {
+   "chi_square": 988.135,
+   "df": 283,
+   "chi_square_df": 3.492,
+   "gfi": 0.882,
+   "tli": 0.907,
+   "cfi": 0.919,
+   "rmsea": 0.066,
+   "pclose": 0.0
+  },
+  "figures_3_and_5_intention": {
+   "chi_square": 1149.451,
+   "df": 280,
+   "chi_square_df": 4.105,
+   "gfi": 0.868,
+   "tli": 0.904,
+   "cfi": 0.917,
+   "rmsea": 0.074,
+   "pclose": 0.0
+  }
+ },
+ "fit_printed_in_text": {
+  "chi_square_df": 3.53,
+  "cfi": 0.955,
+  "rmsea": 0.071
+ }
+}

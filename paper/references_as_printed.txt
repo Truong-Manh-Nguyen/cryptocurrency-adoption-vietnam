@@ -1,0 +1,44 @@
+Ajzen, I. (1985), “From intentions to actions: A theory of planned behavior”, In Action control, 11 - 39. Springer, Berlin, Heidelberg.
+Ajzen, I. (2006), “Constructing a theory of planned behavior questionnaire: Conceptual and methodological considerations”, Retrieved September, 15, 2015.
+Alaeddin, O., & Altounjy, R. (2018). “Trust, Technology Awareness and Satisfaction Effect into the Intention to Use Cryptocurrency among Generation Z in Malaysia”, Article in International Journal of Engineering and Technology, 7(4 - 29), 8 - 10.
+Albayati H, Kim K & Rho J. J (2020), “Acceptance of financial transactions using blockchain technology and cryptocurrency: A customer perspective approach”, Technology in Society. 62(3), 101320.
+Albayati, H., Kim, S. K., & Rho, J. J. (2020), “Accepting financial transactions using blockchain technology and cryptocurrency: A customer perspective approach”, Technology in Society, 62, 101320.
+Alenazy, W. M., Al-Rahmi, W. M., & Khan, M. S. (2019), “Validation of TAM model on social media use for collaborative learning to enhance collaborative authoring”, Ieee Access, 7, 71550 - 71562.
+Arias-Oliva, M., Pelegrín-Borondo, J., & Matías-Clavero, G. (2019), “Variables influencing cryptocurrency use: A technology acceptance model in Spain”, Frontiers in Psychology, 10(MAR), 1 - 13.
+Ayedh, A., Echchabi, A., Battour, M., & Omar, M. (2020), “Malaysian Muslim investors’ behaviour towards the blockchain-based Bitcoin cryptocurrency market”, Journal of Islamic Marketing, 12(4), 690 - 704.
+Bakar, N. A., Rosbi, S., & Uzaki, K. (2017), “Cryptocurrency framework diagnostics from Islamic finance perspective: a new insight of Bitcoin system transaction”, International Journal of Management Science and Business Administration, 4(1), 19 - 28.
+Chaouali, W., Yahia, I. B., & Souiden, N. (2016), “The interplay of counter-conformity motivation, social influence, and trust in customers’ intention to adopt Internet banking services: The case of an emerging country”, Journal of Retailing and Consumer Services, 28, 209 - 218.
+Davis, F. D. (1989), “Perceived usefulness, perceived ease of use, and user acceptance of information technology”, MIS quarterly, 13(3), 319 - 340.
+Davis, F.D., R.P. Bagozzi, & P.R.J.M.s. Warshaw (1989), “User acceptance of computer technology: a comparison of two theoretical models”, Management science, 35(8), 982 - 1003.
+Davis, F. D. J. M. q., “Perceived usefulness, perceived ease of use, and user acceptance of information technology”, MIS quarterly, 1989 - Sep: 319 - 340.
+Devanur, N. R., & Fortnow, L. (2009), “A computational theory of awareness and decision making”, Proceedings of the 12th Conference on Theoretical Aspects of Rationality and Knowledge, 99 - 107.
+Fishbein, M., & Ajzen, I. (1977), “Belief, attitude, intention, and behavior: An introduction to theory and research”, Philosophy and Rhetoric, 10(2), 130 - 132.
+Fishbein, M., & Ajzen, I. (2011), Predicting and changing behavior: The reasoned action approach, Psychology press, USA.
+Fulk, J. (2017), “Social construction of communication technology”, Academy of Management journal, 36(5), 921 - 950.
+Gil-Cordero, Eloy; Cabrera-Sánchez, Juan Pedro; Arrás-Cortés & Manuel Jesús (2020), ‘Cryptocurrencies as a Financial Tool: Acceptance Factors’. Mathematics, 8(11), 1974, 1 - 16.
+Hall, B. H., & Khan, B. (2003), “Adoption of new technology” (No. w9730), National Bureau of Economic Research, from https://www.nber.org/papers/w9730.
+Hong, I.B. & Cha, H.S (2013), “The Mediating Role of Consumer Trust in an Online Merchant in Predicting Purchase Intention”, International Journal of Information Management, 33, 927 - 939.
+Keen, P. G. (1997), “Are you ready for Trust Economy”, Computer World, 31(16), 80.
+Kishore, S. K., & Sequeira, A. H. (2016), “An empirical investigation on mobile banking service adoption in rural Karnataka”, Sage Open, 6(1), 2158244016633731.
+Lee, M.-C. (2009), “Factors influencing the adoption of internet banking: An integration of TAM and TPB with perceived risk and perceived benefit”, Electronic Commerce Research and Applications, 8(3), 130 - 141.
+Mahfuz, M. A., Khanam, L., & Mutharasu, S. A. (2016, March), “The Influence of Website Quality on m-banking Services Adoption in Bangladesh: applying the UTAUT2 model using PLS”, 2016 International Conference on Electrical, Electronics, and Optimization Techniques (ICEEOT), 2329 - 2335.
+McCloskey, D. W. (2006), “The importance of ease of use, usefulness, and trust to online consumers: An examination of the technology acceptance model with older customers”, Journal of Organizational and End User Computing (JOEUC), 18(3), 47 - 65.
+Meera, A. K. M. (2018), “Cryptocurrencies from islamic perspectives: The case of bitcoin”, Buletin Ekonomi Moneter Dan Perbankan, 20(4), 475 - 492.
+Mendoza-Tello, J. C., Mora, H., Pujol-López, F. A., & Lytras, M. D. (2019), “Disruptive innovation of cryptocurrencies in consumer acceptance and trust”, Information Systems and E-Business Management, 17(2 - 4), 195 - 222.
+Mendoza-Tello, Julio C.; Mora, Higinio; Pujol-López, Francisco A. & Lytras, Miltiadis D. (2019), “Disruptive innovation of cryptocurrencies in consumer acceptance and trust”, Information Systems and e-Business Management, 17, 195 - 222.
+Nicholls, G. (2017, September), “Bitcoin awareness and usage in Canada”, Staff Working Papers, 17 - 56.
+Nisha, N. (2016), “Exploring the dimensions of mobile banking service quality: Implications for the banking sector”, International Journal of Business Analytics (IJBAN), 3(3), 60 - 76.
+Olivero, N. & Lunt, P (2004), “Privacy versus Willingness to Disclose in E-Commerce Exchanges: The Effect of Risk Awareness on the Relative Role of Trust and Control”, Journal of Economic Psychology, 25, 243 - 262.
+Rice, R. E., & Aydin, C. (1991), “Attitudes toward new organizational technology: Network proximity as a mechanism for social information processing”, Administrative science quarterly, 36(2), 219 - 244.
+Saif Almuraqab, N. A. (2020), “Predicting determinants of the intention to use digital currency in the UAE: An empirical study”, Electronic Journal of Information Systems in Developing Countries, 86(3), e12125, https://doi.org/10.1002/isd2.12125
+Salloum, S. A., Alhamad, A. Q. M., Al-Emran, M., Monem, A. A., & Shaalan, K. (2019), “Exploring students’ acceptance of e-learning through the development of a comprehensive technology acceptance model”, IEEE access, 7, 128445 - 128462.
+Shahzad, F., Xiu, G. Y., Wang, J., & Shahbaz, M. (2018), “An empirical investigation on the adoption of cryptocurrencies among the people of mainland China”, Technology in Society, 55, 33 - 40.
+Shahzad, F., Xiu, G., Wang, J., & Shahbaz, M. (2018), “An empirical investigation on the adoption of cryptocurrencies among the people of mainland China”, Technology in Society, 55, 33 - 40.
+Shareef, M. A., Kumar, V., Kumar, U., & Dwivedi, Y. K. (2011), “e-Government adoption model (GAM): Differing service maturity levels”, Government Information Quarterly, 28(1), 17 - 35.
+Shin, D.H. (2008), “Understanding purchasing behaviors in a virtual economy: consumer behavior involving virtual currency in Web 2.0 communities”, Interacting with Computer, 20(4 - 5), 433 - 446.
+Tamphakdiphanit, J., & Laokulrach, M. (2020), “Regulations and Behavioral Intention for Use Cryptocurrency in Thailand”, Journal of Applied Economic Sciences, 3(69), 523 - 531. https://doi.org/10.14505/jaes.v15.3(69).01
+Tamphakdiphanit, J., Laokulrach, M. (2020), “Regulations and Behavioral Intention for Use Cryptocurrency in Thailand”, Journal of Applied Economic Sciences, 15(3), 523 - 531.
+Ter Ji-Xi, J., Salamzadeh, Y. & Teoh, A.P. (2021), “Behavioral intention to use cryptocurrency in Malaysia: an empirical study”, The Bottom Line, Vol. 34 No. 2, 170 - 197.
+Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003), “User acceptance of information technology: Toward a unified view”, MIS quarterly, 27(3), 425 - 478.
+Walton, A., & Johnston, K. (2018), “Exploring perceptions of bitcoin adoption: The south african virtual community perspective”, In Interdisciplinary Journal of Information, Knowledge, and Management, 13, 165 - 182.
+Wan, T., & Hoblitzell, M. (2014a), Bitcoin: Fact. Fiction. Future, Retrieved from https://dupress.deloitte.com/dup-us-en/topics/emerging-technologies/bitcoin-fact-fiction-future.html.
